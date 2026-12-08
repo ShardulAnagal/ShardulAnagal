@@ -15,7 +15,7 @@ My part:
 - Built appliance running-cost, EV charging and solar payback calculators on that engine and integrated them into the team's React/Vite app
 - Found a rate-window boundary bug by checking results by hand and fixed it in an isolated, reviewable commit
 
-Case study: CASE_STUDY_LINK
+Case study: https://github.com/ShardulAnagal/home-energy-advisor-case-study
 (The code is in a private university course repository.)
 
 ## Tech
